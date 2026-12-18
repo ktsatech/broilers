@@ -1,0 +1,10 @@
+{
+  "images": [],
+  "_example": {
+    "url": "https://example.com/my-broilers.jpg",
+    "title": "Healthy broilers at Horeb",
+    "description": "Our festive batch, raised with care in Nyakabirizi.",
+    "category": "gallery",
+    "slot": "hero"
+  }
+}

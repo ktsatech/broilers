@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://broiler-hens.vercel.app/sitemap.xml

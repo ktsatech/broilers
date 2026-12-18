@@ -1,0 +1,691 @@
+/* ==========================================================================
+   BROILERS.CSS — Horeb Broilers single-page styles
+   Built on the Horeb Animal Farm design system (global.css + mediaqueries.css).
+   ========================================================================== */
+
+/* ========== HERO ========== */
+.hero {
+    padding: 5.5rem 0 4.5rem;
+    background: var(--gradient-hero);
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: -30%;
+    right: -10%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(184, 92, 26, 0.10) 0%, transparent 70%);
+    pointer-events: none;
+    border-radius: 50%;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 850;
+    line-height: 1.15;
+    color: var(--text-primary);
+    margin-bottom: 1.2rem;
+}
+
+.hero-highlight {
+    color: var(--accent);
+    border-bottom: 3px dotted #e0bc7c;
+}
+
+.hero-content p {
+    font-size: 1.15rem;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+    max-width: 620px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    padding: 10px 24px;
+    border-radius: 40px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: var(--transition);
+}
+
+.btn-outline:hover {
+    background: var(--accent);
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(184, 92, 26, 0.28);
+}
+
+.hero-stats {
+    display: flex;
+    gap: 2.5rem;
+    margin-top: 2.5rem;
+}
+
+.hero-stats .stat h3 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1;
+}
+
+.hero-stats .stat span {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: block;
+    margin-top: 4px;
+}
+
+.hero-image-banner {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    min-height: 380px;
+    border-radius: var(--border-radius);
+    background: linear-gradient(135deg, var(--brand-green-dark), var(--brand-green));
+    box-shadow: var(--shadow);
+    border: 6px solid var(--border-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2.5rem;
+    text-align: center;
+    animation: floatSoft 6s ease-in-out infinite alternate;
+}
+
+.hero-image-banner img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.hero-image-fallback {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 8rem;
+    opacity: 0.35;
+    z-index: 0;
+}
+
+.hero-image-banner h2 {
+    position: relative;
+    z-index: 2;
+    color: #ffffff;
+    font-size: 3rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    line-height: 1.25;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+@keyframes floatSoft {
+    0% { transform: translateY(0px) rotate(0.5deg); }
+    100% { transform: translateY(-12px) rotate(-0.5deg); }
+}
+
+/* ========== SECTION SHELL ========== */
+.why-section,
+.packs-section,
+.order-section {
+    padding: 5rem 0;
+}
+
+.why-section {
+    background: var(--bg-primary);
+}
+
+.packs-section {
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.order-section {
+    background: var(--bg-primary);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 3.5rem;
+}
+
+.section-header code {
+    background: var(--accent-light);
+    color: var(--accent-dark);
+    padding: 2px 8px;
+    border-radius: 8px;
+    font-size: 0.9em;
+}
+
+/* ========== WHY CARDS ========== */
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.why-card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 2rem 1.8rem;
+    border: 1px solid var(--border-light);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    text-align: center;
+}
+
+.why-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--accent);
+}
+
+.why-card h3 {
+    font-size: 1.3rem;
+    color: var(--text-primary);
+    margin-bottom: 0.6rem;
+}
+
+.why-card p {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* ========== FESTIVE PACKS ========== */
+.packs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 2rem;
+}
+
+.pack-card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    border: 1px solid var(--border-light);
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.pack-card.featured {
+    border: 2px solid var(--accent);
+    box-shadow: var(--shadow-hover);
+}
+
+.pack-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+}
+
+.pack-badge {
+    align-self: flex-start;
+    background: var(--accent-light);
+    color: var(--accent-dark);
+    padding: 6px 16px;
+    border-radius: 40px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+.pack-card h3 {
+    font-size: 1.5rem;
+    color: var(--text-primary);
+}
+
+.pack-card p {
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+    flex-grow: 1;
+}
+
+.pack-price {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--accent);
+    background: var(--bg-secondary);
+    border-radius: 14px;
+    padding: 0.7rem 1rem;
+    text-align: center;
+}
+
+.pack-card .btn-primary {
+    justify-content: center;
+}
+
+/* ========== CAROUSEL ========== */
+.carousel-section {
+    padding: 5rem 0;
+    background: var(--bg-primary);
+}
+
+.carousel-3d {
+    perspective: 1200px;
+    width: 100%;
+    height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin: 2rem 0;
+}
+
+#carouselContainer {
+    position: relative;
+    width: 280px;
+    height: 280px;
+    transform-style: preserve-3d;
+    transition: transform 0.8s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+}
+
+.carousel-card {
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border-radius: var(--border-radius);
+    background: linear-gradient(135deg, var(--brand-green), var(--accent));
+    background-size: cover;
+    background-position: center;
+    box-shadow: var(--shadow);
+    border: 5px solid var(--card-bg);
+    backface-visibility: visible;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.carousel-card::after {
+    content: attr(data-emoji);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -60%);
+    font-size: 5rem;
+    opacity: 0.5;
+}
+
+.carousel-card.has-image::after {
+    display: none;
+}
+
+.carousel-card span {
+    position: relative;
+    z-index: 2;
+    background: rgba(18, 22, 16, 0.72);
+    color: #ffffff;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 40px;
+    margin-bottom: 0.9rem;
+    text-align: center;
+}
+
+.carousel-controls {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+
+.carousel-btn {
+    background: var(--accent);
+    border: none;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(184, 92, 26, 0.25);
+    transition: var(--transition);
+}
+
+.carousel-btn:hover {
+    background: var(--accent-dark);
+    transform: scale(1.1);
+}
+
+/* ========== IMAGE GALLERY (images.json) ========== */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3.5rem;
+}
+
+.gallery-card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-light);
+    transition: var(--transition);
+}
+
+.gallery-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-hover);
+}
+
+.gallery-img {
+    height: 190px;
+    background: linear-gradient(135deg, var(--brand-green-light), var(--accent-light));
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    opacity: 0.95;
+}
+
+.gallery-card-info {
+    padding: 1.2rem;
+}
+
+.gallery-card-info h3 {
+    font-size: 1.1rem;
+    color: var(--text-primary);
+    margin-bottom: 0.4rem;
+}
+
+.gallery-card-info p {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+.loading,
+.no-results {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 2rem;
+    color: var(--text-secondary);
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    border: 1px dashed var(--border-light);
+}
+
+/* ========== ORDER / CONTACT ========== */
+.steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.step {
+    background: var(--card-bg);
+    border: 1px solid var(--border-light);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+
+.step span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #ffffff;
+    font-weight: 800;
+    margin-bottom: 0.8rem;
+}
+
+.step strong {
+    display: block;
+    color: var(--text-primary);
+    margin-bottom: 0.3rem;
+}
+
+.step p {
+    color: var(--text-secondary);
+    font-size: 0.88rem;
+}
+
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.contact-card {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    border: 1px solid var(--border-light);
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--accent);
+}
+
+.card-icon {
+    font-size: 2.8rem;
+    color: var(--accent);
+    margin-bottom: 1rem;
+}
+
+.contact-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 0.6rem;
+    color: var(--text-primary);
+}
+
+.phone-number {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--accent);
+    margin-bottom: 0.3rem;
+}
+
+.contact-card small {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    display: inline-block;
+    margin-top: 0.4rem;
+}
+
+.contact-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin-top: 1.2rem;
+}
+
+.call-link,
+.whatsapp-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.call-link {
+    background: var(--accent);
+    color: #ffffff;
+}
+
+.call-link:hover {
+    background: var(--accent-dark);
+    transform: scale(1.05);
+}
+
+.whatsapp-link {
+    background: #25D366;
+    color: #ffffff;
+}
+
+.whatsapp-link:hover {
+    background: #128C7E;
+    transform: scale(1.05);
+}
+
+.order-note {
+    margin-top: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.9rem;
+    text-align: left;
+    background: var(--accent-light);
+    border-radius: var(--border-radius);
+    padding: 1.2rem 1.5rem;
+    color: var(--text-primary);
+}
+
+.order-note i {
+    color: var(--accent);
+    font-size: 1.4rem;
+}
+
+.order-note p {
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+}
+
+/* ========== BOTTOM LINK TO THE MAIN FARM ========== */
+.farm-link-section {
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border-light);
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.farm-link-section p {
+    color: var(--text-secondary);
+    font-size: 1rem;
+    margin-bottom: 1.2rem;
+}
+
+.farm-link-btn {
+    font-size: 1rem;
+    padding: 14px 32px;
+}
+
+.footer-grid {
+    justify-content: center;
+}
+
+/* ========== DARK MODE TWEAKS ========== */
+body.dark .hero-image-fallback {
+    opacity: 0.18;
+}
+
+body.dark .section-header code {
+    color: #f0c79a;
+}
+
+/* ========== RESPONSIVE (page-specific; shared rules live in mediaqueries.css) ========== */
+@media (max-width: 1000px) {
+    .hero-grid {
+        gap: 2rem;
+    }
+
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-image-banner h2 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-actions .btn-primary,
+    .hero-actions .btn-outline {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-stats {
+        gap: 1.5rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .why-section,
+    .packs-section,
+    .carousel-section,
+    .order-section {
+        padding: 3rem 0;
+    }
+
+    .carousel-3d {
+        height: 300px;
+    }
+
+    #carouselContainer,
+    .carousel-card {
+        width: 220px;
+        height: 220px;
+    }
+
+    .carousel-card::after {
+        font-size: 3.5rem;
+    }
+
+    .order-note {
+        flex-direction: column;
+        text-align: center;
+    }
+}
