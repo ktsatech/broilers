@@ -1,10 +1,106 @@
 {
-  "images": [],
-  "_example": {
-    "url": "https://example.com/my-broilers.jpg",
-    "title": "Healthy broilers at Horeb",
-    "description": "Our festive batch, raised with care in Nyakabirizi.",
-    "category": "gallery",
-    "slot": "hero"
-  }
+  "images": [
+    {
+      "url": "broiler1.jpg",
+      "title": "A glance at the broiler biwo young Largrd at the farm",
+      "description": "3.8kg broiler at the farm",
+      "category": "broiler"
+    },
+    {
+      "url": "broiler2.jpg",
+      "title": "BIger sizes declare the name",
+      "description": "THe festive season is waiting",
+      "category": "broiler"
+    },
+    {
+      "url": "broiler3.jpg",
+      "title": "Piglets exploring the pen",
+      "description": "Healthy pbirds.",
+      "category": "broiler"
+    },
+    {
+      "url": "broiler4.jpg",
+      "title": "broiler birds",
+      "description": "Make your order in time.",
+      "category": "broiler"
+    },
+    {
+      "url": "broiler5.jpg",
+      "title": "only 35,000",
+      "description": "Create the joy at home ",
+      "category": "Broiler"
+    },
+    {
+      "url": "broiler6.jpg",
+      "title": "when it comes to broilers",
+      "description": "Imagine the test that cant be found anywhere",
+      "category": "Broiler"
+    },
+     {
+      "url": "broiler7.jpg",
+      "title": "Piglets exploring the pen",
+      "description": "Healthy pbirds.",
+      "category": "broiler"
+    },
+    {
+      "url": "broiler8.jpg",
+      "title": "broiler birds",
+      "description": "Make your order in time.",
+      "category": "broiler"
+    },
+    {
+      "url": "broiler9.jpg",
+      "title": "only 35,000",
+      "description": "Create the joy at home ",
+      "category": "Broiler"
+    },
+     {
+      "url": "broiler10.jpg",
+      "title": "BIger sizes declare the name",
+      "description": "THe festive season is waiting",
+      "category": "broiler"
+    },
+    {
+      "url": "broiler11.jpg",
+      "title": "Piglets exploring the pen",
+      "description": "Healthy pbirds.",
+      "category": "broiler"
+    },
+    {
+      "url": "broiler13.jpg",
+      "title": "broiler birds",
+      "description": "Make your order in time.",
+      "category": "broiler"
+    },
+    {
+      "url": "broiler13.jpg",
+      "title": "only 35,000",
+      "description": "Create the joy at home ",
+      "category": "Broiler"
+    },
+    {
+      "url": "broiler14.jpg",
+      "title": "when it comes to broilers",
+      "description": "Imagine the test that cant be found anywhere",
+      "category": "Broiler"
+    },
+     {
+      "url": "broiler15.jpg",
+      "title": "Piglets exploring the pen",
+      "description": "Healthy pbirds.",
+      "category": "broiler"
+    },
+    {
+      "url": "broiler16.jpg",
+      "title": "broiler birds",
+      "description": "Make your order in time.",
+      "category": "broiler"
+    },
+    {
+      "url": "broiler17.jpg",
+      "title": "only 35,000",
+      "description": "Create the joy at home ",
+      "category": "Broiler"
+    }
+  ]
 }
